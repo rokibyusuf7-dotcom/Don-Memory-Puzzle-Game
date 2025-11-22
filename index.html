@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Memory Puzzle Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ✅ Logo -->
+  <img id="logo" src="logo.png" alt="Game Logo">
+
+  <h1>Memory Puzzle Game</h1>
+
+  <!-- ✅ Settings Button -->
+  <button id="settingsBtn">⚙️ Settings</button>
+
+  <!-- ✅ Popup Settings Modal -->
+  <div id="settingsModal" class="modal">
+    <div class="modal-content">
+      <span id="closeBtn">&times;</span>
+
+      <h2>Settings</h2>
+
+      <label for="level">Level:</label>
+      <select id="level">
+        <option value="easy">Easy (8 cards)</option>
+        <option value="medium">Medium (12 cards)</option>
+        <option value="hard">Hard (16 cards)</option>
+      </select>
+
+      <button id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+  <div id="game"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
